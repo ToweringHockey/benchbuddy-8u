@@ -1,0 +1,66 @@
+{
+  "id": "com.benchbuddy8u.app",
+  "name": "BenchBuddy 8U",
+  "short_name": "BenchBuddy",
+  "description": "Bench-side line and shift manager for 8U hockey: rotations, situational lines, faceoff assignment, and live ice-time tracking.",
+  "lang": "en",
+  "dir": "ltr",
+
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+
+  "screenshots": [
+    {
+      "src": "/screenshots/phone-onice-1080x1920.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "On-ice + Next-up view"
+    },
+    {
+      "src": "/screenshots/phone-stats-1080x1920.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Shift counts & ice-time %"
+    },
+    {
+      "src": "/screenshots/tablet-lines-1280x720.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Lines editor & coach sets"
+    }
+  ],
+
+  "categories": ["sports", "productivity"],
+
+  "shortcuts": [
+    {
+      "name": "On-Ice",
+      "short_name": "On-Ice",
+      "url": "/#on-ice"
+    },
+    {
+      "name": "Stats",
+      "short_name": "Stats",
+      "url": "/#stats"
+    },
+    {
+      "name": "Edit Lines",
+      "short_name": "Edit",
+      "url": "/#edit"
+    }
+  ],
+
+  "prefer_related_applications": false
+}
